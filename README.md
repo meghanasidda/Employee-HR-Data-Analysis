@@ -26,11 +26,12 @@ Project Status
 Currently working on the project. Data exploration and analysis are the next steps.
 
 Repository Structure
-text
 Employee-HR-Data-Analysis/
 │
 ├── HR_ANALYSIS.csv
-└── README.md
+├── README.md
+└── HR_Analysis.sql
+
 
 What I Learned
 
