@@ -1,82 +1,87 @@
-Employee HR Data Analysis using SQL
-About the Project
 
-This is one of my beginner-level data analysis projects, where I worked with an employee HR dataset using MySQL.
+# Employee HR Data Analysis using SQL
 
-The main purpose of this project was to practise SQL queries and understand how employee data can be explored to find useful information about an organization's workforce.
+## About the Project
 
-I worked on creating a database, designing a table, inserting employee records, and performing different types of queries to analyse the data.
+This is a beginner-level data analysis project where I explored an employee HR dataset using MySQL.
 
-Dataset
+The main goal of this project was to practise SQL and understand how employee data can be analysed to find useful information about an organization's workforce.
+
+I created a database, designed a table, inserted employee records, and performed different SQL queries to explore the data.
+
+## Dataset
 
 The dataset contains information about 30 employees, including:
 
-Employee ID
-Employee Name
-Age
-Gender
-Department
-Job Role
-Salary
-Experience
-Date of Joining
+- Employee ID
+- Employee Name
+- Age
+- Gender
+- Department
+- Job Role
+- Salary
+- Experience
+- Date of Joining
 
-The dataset is saved in this repository as HR_ANALYSIS.csv.
+The dataset is available in this repository as `HR_ANALYSIS.csv`.
 
-Tools Used
-MySQL Workbench
-MySQL
-Microsoft Excel (for working with the CSV file)
-GitHub
-SQL Concepts Practised
+## Tools Used
 
-During this project, I worked with the following SQL concepts:
+- MySQL
+- MySQL Workbench
+- Microsoft Excel
+- GitHub
 
-Database and table creation
-Inserting records into a table
-SELECT statements
-WHERE conditions
-ORDER BY
-GROUP BY and HAVING
-Aggregate functions such as COUNT(), AVG(), SUM() and MAX()
-Subqueries
-Correlated subqueries
-CASE statements
-Date functions
-LIMIT
-Analysis Performed
+## SQL Concepts Covered
 
-Using SQL, I explored different aspects of the employee dataset, including:
+- Database and table creation
+- INSERT and SELECT statements
+- WHERE conditions
+- ORDER BY
+- GROUP BY and HAVING
+- Aggregate functions (COUNT, AVG, SUM, MAX)
+- Subqueries
+- Correlated subqueries
+- CASE statements
+- Date functions
+- LIMIT
 
-Total number of employees
-Employee distribution across departments
-Male and female employee counts
-Average salary of employees
-Highest and lowest paid employees
-Department-wise salary expenditure
-Employees earning above the company's average salary
-Employees earning above their department's average salary
-Second-highest salary overall and within each department
-Average experience across departments
-Number of employees joining each year
-Project Files
-text
-Employee-HR-Data-Analysis/
-│
-├── HR_ANALYSIS.csv
-├── HR_ANALYSIS.sql
-└── README.md
+## Analysis Performed
 
-What I Learned
+I used SQL queries to explore the following:
 
-While working on this project, I got practical experience writing SQL queries and using different SQL functions to explore employee data.
+- Total number of employees
+- Department-wise employee count
+- Gender distribution
+- Average employee salary
+- Highest and lowest paid employees
+- Total salary expenditure by department
+- Employees earning above the company average salary
+- Employees earning above their department's average salary
+- Second-highest salary
+- Average experience by department
+- Employee joining trends by year
 
-I also improved my understanding of grouping, filtering, aggregate functions and subqueries.
+## Project Files
 
-This project helped me build confidence in using SQL for basic data analysis.
+    Employee-HR-Data-Analysis/
+    |
+    |-- HR_ANALYSIS.csv
+    |-- HR_ANALYSIS.sql
+    |-- README.md
 
-Project Status
+## What I Learned
 
-Completed the initial SQL analysis and practising further to improve my data analysis skills.
+Working on this project helped me gain practical experience in writing SQL queries and exploring employee data.
+
+I improved my understanding of filtering, grouping, aggregate functions, subqueries, and conditional statements.
+
+This project is part of my learning journey in data analytics.
+
+## Project Status
+
+Initial SQL analysis completed.
+
+---
 
 Thank you for visiting my project!
